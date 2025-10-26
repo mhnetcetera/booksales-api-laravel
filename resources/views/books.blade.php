@@ -8,12 +8,12 @@
 <body>
     <h1>Nama - nama Buku:</h1>
 
-    @foreach ($books as $item)
+    @foreach ($books as $book)
     <ul>
-        <li>{{ $item['title'] }}</li>
-        <li>{{ $item['description'] }}</li>
-        <li>{{ $item['price'] }}</li>
-        <li>{{ $item['stock'] }}</li>
+        <li>{{ $book['title'] }}</li>
+        <li>{{ $book['description'] }}</li>
+        <li>{{ $book['price'] }}</li>
+        <li>{{ $book['stock'] }}</li>
     </ul>
     @endforeach
 </body>
